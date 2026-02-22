@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="ContactsApp.Views.ContactDetailsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Contact Details">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Image
+                x:Name="PhotoImage"
+                HeightRequest="200"
+                Aspect="AspectFill" />
+
+            <Label
+                x:Name="NameLabel"
+                FontSize="24"
+                FontAttributes="Bold" />
+
+            <Label
+                x:Name="EmailLabel"
+                FontSize="18" />
+
+            <Label
+                x:Name="PhoneLabel"
+                FontSize="18" />
+
+            <Label
+                x:Name="DescriptionLabel"
+                FontSize="16" />
+
+            <Button
+                Text="Back"
+                Clicked="OnBackClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
